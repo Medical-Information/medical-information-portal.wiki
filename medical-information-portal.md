@@ -29,3 +29,11 @@
 * Васюта Галина
 * Эрендженова Баира
 
+## Cтек проекта:
+* backend - Django, DRF, 
+* frontend - React,
+* UX/UI - Figma,
+* QA - Postman, Swagger, DevTools.
+
+## Срок проекта
+22.06.2023 - 22.08.2023
