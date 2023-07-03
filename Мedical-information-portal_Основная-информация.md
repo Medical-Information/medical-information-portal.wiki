@@ -37,3 +37,6 @@
 
 ## Срок проекта
 22.06.2023 - 22.08.2023
+
+# Ссылка на фич-лист проекта
+https://docs.google.com/spreadsheets/d/18u-ySrAT-3E0gE3QDOaDK3YKmbCELYWjZcYLV5daJns/edit?usp=sharing
